@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111210">
+  <meta name="description" content="VESPER. Presença que impressiona. Conheça o Honda Civic e a Ford Ranger Raptor.">
+  <title>VESPER — Presença que impressiona</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="hero.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero__showroom" src="assets/showroom.png" alt="" width="1735" height="906" fetchpriority="high">
+      <header class="header">
+        <a class="wordmark" href="./" aria-label="VESPER, início">VESPER<span>AUTOMÓVEIS</span></a>
+        <span class="header__signature">O próximo capítulo é seu.</span>
+        <a class="header__link" href="#veiculos">Conheça os veículos <span aria-hidden="true">↗</span></a>
+      </header>
+      <div class="hero__copy">
+        <p class="eyebrow">Design. Potência. Personalidade.</p>
+        <h1 id="hero-title">Presença que<br><em>impressiona.</em></h1>
+        <p class="hero__description">Duas personalidades. A mesma vontade de ir além.<br>Encontre o seu próximo capítulo na VESPER.</p>
+      </div>
+      <div class="hero__stage" aria-label="Honda Civic cinza e Ford Ranger Raptor laranja no showroom">
+        <div class="vehicle vehicle--civic">
+          <img src="assets/civic.png" alt="Honda Civic cinza, visto de frente em três quartos" width="1766" height="881" fetchpriority="high">
+        </div>
+        <div class="vehicle vehicle--raptor">
+          <img src="assets/raptor.png" alt="Ford Ranger Raptor laranja, vista de frente em três quartos" width="1773" height="887" fetchpriority="high">
+        </div>
+      </div>
+      <div class="hero__footer"><span>Uma escolha à altura de quem você é.</span><a href="#veiculos">Explore os dois modelos <span aria-hidden="true">↓</span></a></div>
+    </section>
+    <section class="models" id="veiculos" aria-labelledby="models-title">
+      <div><p class="eyebrow">Encontre sua personalidade</p><h2 id="models-title">Qual é o seu próximo capítulo?</h2></div>
+      <div class="model"><span>HONDA</span><h3>Civic</h3><p>Elegância em cada linha.</p></div>
+      <div class="model"><span>FORD</span><h3>Ranger Raptor</h3><p>Presença em qualquer caminho.</p></div>
+    </section>
+  </main>
+</body>
+</html>
