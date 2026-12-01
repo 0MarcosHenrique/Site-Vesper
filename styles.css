@@ -59,10 +59,16 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 7px; }
 .showcase__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 24px; row-gap: 54px; }
 .showcase__photo { display: flex; align-items: center; justify-content: center; aspect-ratio: 4 / 3; background: #202725; color: var(--muted); }
 .showcase__photo span { padding: 20px; font-size: 13px; font-weight: 500; letter-spacing: .04em; text-align: center; }
-.showcase__details { padding-top: 20px; }
-.showcase__details > span { color: var(--accent); font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+.showcase__details { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px 16px; padding-top: 20px; }
+.showcase__identity { flex: 1 1 250px; min-width: 0; }
+.showcase__identity > span { color: var(--accent); font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
 .showcase__details h2, .showcase__details h3 { margin: 8px 0 5px; color: var(--paper); font-size: clamp(20px, 1.6vw, 26px); font-weight: 700; line-height: 1.3; }
 .showcase__details p { margin: 0; color: var(--muted); font-size: 14px; }
+.showcase__vehicle-action { display: flex; flex: 0 0 auto; flex-direction: column; align-items: flex-end; gap: 2px; margin-top: 12px; }
+.showcase__vehicle-action button { display: inline-flex; align-items: center; justify-content: center; min-width: 124px; min-height: 44px; padding: 0 16px; border: 1px solid var(--accent); border-radius: 0; background: transparent; color: var(--paper); font: 600 13px Manrope, Arial, sans-serif; white-space: nowrap; cursor: default; transition: color .2s ease, border-color .2s ease, background-color .2s ease; }
+.showcase__vehicle-action button:hover, .showcase__vehicle-action button:focus-visible { color: var(--accent); border-color: var(--paper); background: #91d0bd12; }
+.showcase__vehicle-action button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.showcase__vehicle-action small { color: var(--muted); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
 .showcase__action { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-top: 72px; }
 .showcase__button { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 30px; border: 1px solid var(--accent); background: transparent; color: var(--paper); font: 600 14px Manrope, Arial, sans-serif; letter-spacing: .04em; transition: background-color .2s ease, color .2s ease; }
 .showcase__button:hover { background: var(--accent); color: var(--base); }
@@ -148,6 +154,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 7px; }
   .showcase__intro h1, .showcase__intro h2 { font-size: 38px; }
   .showcase__grid { grid-template-columns: minmax(0, 1fr); row-gap: 38px; }
   .showcase__details h2, .showcase__details h3 { font-size: 23px; }
+  .showcase__vehicle-action { align-items: flex-start; margin-top: 0; }
   .showcase__action { margin-top: 56px; }
 }
 @media (max-width: 600px) and (prefers-reduced-motion: no-preference) {
@@ -164,4 +171,5 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 7px; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .page-transition { display: none; }
+  .showcase__vehicle-action button { transition: none; }
 }
