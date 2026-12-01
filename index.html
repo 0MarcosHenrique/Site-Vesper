@@ -4,21 +4,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#030506">
+  <script>try { if (sessionStorage.getItem('vesper-page-transition') === location.pathname + location.search) { document.documentElement.classList.add('transition-arrival'); setTimeout(() => document.documentElement.classList.remove('transition-arrival', 'transition-revealing'), 1200); } } catch { /* Storage is optional. */ }</script>
   <link rel="preload" href="assets/fonts/BodoniModa-VariableFont_opsz,wght.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="assets/fonts/Manrope-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
   <meta name="description" content="VESPER. Presença que impressiona. Conheça o Honda Civic e a Ford Ranger Raptor.">
   <title>VESPER — Presença que impressiona</title>
   <link rel="stylesheet" href="styles.css">
   <script src="header.js" defer></script>
+  <script src="page-transition.js" defer></script>
 </head>
 <body>
+  <div class="page-transition" aria-hidden="true">
+    <div class="page-transition__band page-transition__band--first"></div>
+    <div class="page-transition__band page-transition__band--second"></div>
+    <div class="page-transition__band page-transition__band--last"></div>
+    <img class="page-transition__logo" src="assets/brand/vesper-logo-transparente.png" alt="" width="1254" height="1254">
+  </div>
   <main>
     <section class="hero" aria-labelledby="hero-title">
       <img class="hero__showroom" src="assets/showroom.png" alt="" width="1735" height="906" fetchpriority="high">
       <header class="header">
         <nav class="header__nav header__nav--left" aria-label="Navegação principal">
           <a href="./" aria-current="page">Início</a>
-          <a href="#veiculos">Veículos</a>
+          <a href="estoque.html">Veículos</a>
           <span class="header__pending" aria-label="Sobre a VESPER, destino ainda não disponível" title="Destino ainda não disponível">Sobre a VESPER</span>
         </nav>
         <a class="wordmark" href="./" aria-label="VESPER, início"><img src="assets/brand/vesper-logo-linha.png" alt="" width="2066" height="761"></a>
@@ -31,7 +39,7 @@
           <summary aria-label="Abrir ou fechar menu">Menu <span class="header__menu-icon" aria-hidden="true"></span></summary>
           <nav class="header__mobile-nav" aria-label="Menu móvel">
             <a href="./" aria-current="page">Início</a>
-            <a href="#veiculos">Veículos</a>
+            <a href="estoque.html">Veículos</a>
             <span class="header__pending">Sobre a VESPER <small>Em breve</small></span>
             <span class="header__pending">Venda seu carro <small>Em breve</small></span>
             <span class="header__pending">Agendar visita <small>Em breve</small></span>
@@ -85,8 +93,7 @@
         </article>
       </div>
       <div class="showcase__action">
-        <button class="showcase__button" type="button" disabled data-future-href="estoque.html">Explorar todos os veículos</button>
-        <p>Página de estoque em preparação.</p>
+        <a class="showcase__button" href="estoque.html">Explorar todos os veículos</a>
       </div>
     </section>
   </main>

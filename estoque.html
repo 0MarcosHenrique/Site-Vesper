@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#030506">
+  <script>try { if (sessionStorage.getItem('vesper-page-transition') === location.pathname + location.search) { document.documentElement.classList.add('transition-arrival'); setTimeout(() => document.documentElement.classList.remove('transition-arrival', 'transition-revealing'), 1200); } } catch { /* Storage is optional. */ }</script>
+  <link rel="preload" href="assets/fonts/BodoniModa-VariableFont_opsz,wght.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/Manrope-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
+  <meta name="description" content="Conheça os seis veículos em destaque da VESPER.">
+  <title>Veículos em destaque — VESPER</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="header.js" defer></script>
+  <script src="page-transition.js" defer></script>
+</head>
+<body>
+  <div class="page-transition" aria-hidden="true">
+    <div class="page-transition__band page-transition__band--first"></div>
+    <div class="page-transition__band page-transition__band--second"></div>
+    <div class="page-transition__band page-transition__band--last"></div>
+    <img class="page-transition__logo" src="assets/brand/vesper-logo-transparente.png" alt="" width="1254" height="1254">
+  </div>
+  <main class="stock-page">
+    <header class="header">
+      <nav class="header__nav header__nav--left" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="estoque.html" aria-current="page">Veículos</a>
+        <span class="header__pending" aria-label="Sobre a VESPER, destino ainda não disponível" title="Destino ainda não disponível">Sobre a VESPER</span>
+      </nav>
+      <a class="wordmark" href="index.html" aria-label="VESPER, início"><img src="assets/brand/vesper-logo-linha.png" alt="" width="2066" height="761"></a>
+      <nav class="header__nav header__nav--right" aria-label="Contato e serviços">
+        <span class="header__pending" aria-label="Venda seu carro, destino ainda não disponível" title="Destino ainda não disponível">Venda seu carro</span>
+        <span class="header__pending" aria-label="Agendar visita, destino ainda não disponível" title="Destino ainda não disponível">Agendar visita</span>
+        <span class="header__pending" aria-label="Contato, destino ainda não disponível" title="Destino ainda não disponível">Contato</span>
+      </nav>
+      <details class="header__menu">
+        <summary aria-label="Abrir ou fechar menu">Menu <span class="header__menu-icon" aria-hidden="true"></span></summary>
+        <nav class="header__mobile-nav" aria-label="Menu móvel">
+          <a href="index.html">Início</a>
+          <a href="estoque.html" aria-current="page">Veículos</a>
+          <span class="header__pending">Sobre a VESPER <small>Em breve</small></span>
+          <span class="header__pending">Venda seu carro <small>Em breve</small></span>
+          <span class="header__pending">Agendar visita <small>Em breve</small></span>
+          <span class="header__pending">Contato <small>Em breve</small></span>
+        </nav>
+      </details>
+    </header>
+    <section class="showcase stock-page__catalog" id="veiculos" aria-labelledby="stock-title">
+      <div class="showcase__intro">
+        <div>
+          <p class="eyebrow">Veículos em destaque</p>
+          <h1 id="stock-title">Uma seleção para quem exige mais.</h1>
+        </div>
+        <p class="showcase__lead">Seis formas de viver o próximo caminho.</p>
+      </div>
+      <div class="showcase__grid">
+        <article class="showcase__card">
+          <div class="showcase__photo" aria-hidden="true"><span>Porsche 911 Carrera</span></div>
+          <div class="showcase__details"><span>Porsche</span><h2>911 Carrera</h2><p>Esportivo</p></div>
+        </article>
+        <article class="showcase__card">
+          <div class="showcase__photo" aria-hidden="true"><span>BMW M4 Competition</span></div>
+          <div class="showcase__details"><span>BMW</span><h2>M4 Competition</h2><p>Esportivo</p></div>
+        </article>
+        <article class="showcase__card">
+          <div class="showcase__photo" aria-hidden="true"><span>Audi RS6 Avant</span></div>
+          <div class="showcase__details"><span>Audi</span><h2>RS6 Avant</h2><p>Perua</p></div>
+        </article>
+        <article class="showcase__card">
+          <div class="showcase__photo" aria-hidden="true"><span>Mercedes-AMG GT 63</span></div>
+          <div class="showcase__details"><span>Mercedes-AMG</span><h2>GT 63</h2><p>Esportivo</p></div>
+        </article>
+        <article class="showcase__card">
+          <div class="showcase__photo" aria-hidden="true"><span>Honda Civic Touring</span></div>
+          <div class="showcase__details"><span>Honda</span><h2>Civic Touring</h2><p>Sedã</p></div>
+        </article>
+        <article class="showcase__card">
+          <div class="showcase__photo" aria-hidden="true"><span>Ford Ranger Raptor</span></div>
+          <div class="showcase__details"><span>Ford</span><h2>Ranger Raptor</h2><p>Picape</p></div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
