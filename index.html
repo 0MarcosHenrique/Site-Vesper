@@ -7,8 +7,8 @@
   <script>try { if (sessionStorage.getItem('vesper-page-transition') === location.pathname + location.search) { document.documentElement.classList.add('transition-arrival'); setTimeout(() => document.documentElement.classList.remove('transition-arrival', 'transition-revealing'), 1200); } } catch { /* Storage is optional. */ }</script>
   <link rel="preload" href="assets/fonts/BodoniModa-VariableFont_opsz,wght.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="assets/fonts/Manrope-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
-  <meta name="description" content="VESPER. Presença que impressiona. Conheça o Honda Civic e a Ford Ranger Raptor.">
-  <title>VESPER — Presença que impressiona</title>
+  <meta name="description" content="Conheça a VESPER, concessionária multimarcas com modelos de diferentes estilos apresentados com cuidado.">
+  <title>VESPER — Concessionária multimarcas</title>
   <link rel="stylesheet" href="styles.css">
   <script src="header.js" defer></script>
   <script src="page-transition.js" defer></script>
@@ -27,7 +27,7 @@
         <nav class="header__nav header__nav--left" aria-label="Navegação principal">
           <a href="./" aria-current="page">Início</a>
           <a href="estoque.html">Veículos</a>
-          <a href="#sobre">Sobre a VESPER</a>
+          <a href="sobre.html">Sobre a VESPER</a>
         </nav>
         <a class="wordmark" href="./" aria-label="VESPER, início"><img src="assets/brand/vesper-logo-linha.png" alt="" width="2066" height="761"></a>
         <nav class="header__nav header__nav--right" aria-label="Contato e serviços">
@@ -40,7 +40,7 @@
           <nav class="header__mobile-nav" aria-label="Menu móvel">
             <a href="./" aria-current="page">Início</a>
             <a href="estoque.html">Veículos</a>
-            <a href="#sobre">Sobre a VESPER</a>
+            <a href="sobre.html">Sobre a VESPER</a>
             <span class="header__pending">Venda seu carro <small>Em breve</small></span>
             <span class="header__pending">Agendar visita <small>Em breve</small></span>
             <span class="header__pending">Contato <small>Em breve</small></span>
@@ -56,15 +56,15 @@
           <img src="assets/raptor.png" alt="Ford Ranger Raptor laranja, vista de frente em três quartos" width="1773" height="887" fetchpriority="high">
         </div>
       </div>
-      <div class="hero__footer"><span>VESPER AUTOMÓVEIS</span><a href="#veiculos" aria-label="Explorar os veículos">Explorar <span aria-hidden="true">↓</span></a></div>
+      <div class="hero__footer"><span>VESPER AUTOMÓVEIS</span><a href="#veiculos" aria-label="Ver veículos em destaque">Ver veículos <span aria-hidden="true">↓</span></a></div>
     </section>
     <section class="showcase" id="veiculos" aria-labelledby="showcase-title">
       <div class="showcase__intro">
         <div>
-          <p class="eyebrow">Veículos em destaque</p>
-          <h2 id="showcase-title">Uma seleção para quem exige mais.</h2>
+          <p class="eyebrow">Nossa seleção</p>
+          <h2 id="showcase-title">Conheça os modelos em destaque.</h2>
         </div>
-        <p class="showcase__lead">Seis formas de viver o próximo caminho.</p>
+        <p class="showcase__lead">Veículos de estilos diferentes para você conhecer.</p>
       </div>
       <div class="showcase__grid">
         <article class="showcase__card">
@@ -119,17 +119,16 @@
         <img src="assets/experience/fachada-vesper-noturna.png" alt="Fachada noturna da VESPER, com a entrada iluminada e o showroom ao fundo" width="1448" height="1086" loading="lazy" decoding="async">
       </div>
       <div class="experience__content">
-        <h2 id="experience-title">A experiência VESPER</h2>
-        <p class="experience__statement">Mais do que encontrar um carro. Encontrar o seu.</p>
-        <p class="experience__description">A VESPER reúne veículos de diferentes estilos com o mesmo olhar: escolha cuidadosa, apresentação clara e atenção a cada detalhe da experiência.</p>
+        <h2 id="experience-title">A VESPER, de perto</h2>
+        <p class="experience__statement">Escolha com tempo para olhar cada detalhe.</p>
+        <p class="experience__description">No showroom, você pode conhecer os veículos com calma e conversar sobre o que procura. Cada modelo é apresentado com atenção para facilitar sua escolha.</p>
         <ol class="experience__pillars">
-          <li><span class="experience__number">01</span><div><h3>Seleção criteriosa</h3><p>Uma curadoria que valoriza personalidade, presença e qualidade.</p></div></li>
+          <li><span class="experience__number">01</span><div><h3>Seleção criteriosa</h3><p>Modelos de estilos diferentes, escolhidos com atenção.</p></div></li>
           <li><span class="experience__number">02</span><div><h3>Atendimento pessoal</h3><p>Uma conversa para entender o que faz sentido para cada pessoa.</p></div></li>
-          <li><span class="experience__number">03</span><div><h3>Visita agendada</h3><p>Tempo e atenção para conhecer o veículo com calma.</p></div></li>
+          <li><span class="experience__number">03</span><div><h3>Visita agendada</h3><p>Um momento para observar o veículo de perto.</p></div></li>
         </ol>
         <div class="experience__action">
-          <button class="showcase__button" type="button" aria-disabled="true" aria-label="Conheça a VESPER, página em preparação" title="Página institucional em preparação">Conheça a VESPER</button>
-          <small>Em breve</small>
+          <a class="showcase__button" href="sobre.html">Conheça a VESPER</a>
         </div>
       </div>
     </section>

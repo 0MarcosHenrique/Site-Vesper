@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#030506">
+  <script>try { if (sessionStorage.getItem('vesper-page-transition') === location.pathname + location.search) { document.documentElement.classList.add('transition-arrival'); setTimeout(() => document.documentElement.classList.remove('transition-arrival', 'transition-revealing'), 1200); } } catch { /* Storage is optional. */ }</script>
+  <link rel="preload" href="assets/fonts/BodoniModa-VariableFont_opsz,wght.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/Manrope-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
+  <meta name="description" content="Conheça a VESPER, concessionária multimarcas com uma seleção cuidadosa e um espaço para observar os veículos de perto.">
+  <title>Conheça a VESPER — VESPER</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="header.js" defer></script>
+  <script src="page-transition.js" defer></script>
+</head>
+<body>
+  <div class="page-transition" aria-hidden="true">
+    <div class="page-transition__band page-transition__band--first"></div>
+    <div class="page-transition__band page-transition__band--second"></div>
+    <div class="page-transition__band page-transition__band--last"></div>
+    <img class="page-transition__logo" src="assets/brand/vesper-logo-transparente.png" alt="" width="1254" height="1254">
+  </div>
+  <main class="about-page">
+    <section class="about-hero" aria-labelledby="about-title">
+      <img class="about-hero__image" src="assets/experience/fachada-vesper-noturna.png" alt="Fachada noturna da VESPER com letreiro iluminado e showroom ao fundo" width="1448" height="1086" fetchpriority="high">
+      <header class="header">
+        <nav class="header__nav header__nav--left" aria-label="Navegação principal">
+          <a href="index.html">Início</a>
+          <a href="estoque.html">Veículos</a>
+          <a href="sobre.html" aria-current="page">Sobre a VESPER</a>
+        </nav>
+        <a class="wordmark" href="index.html" aria-label="VESPER, início"><img src="assets/brand/vesper-logo-linha.png" alt="" width="2066" height="761"></a>
+        <nav class="header__nav header__nav--right" aria-label="Contato e serviços">
+          <span class="header__pending" aria-label="Venda seu carro, destino ainda não disponível" title="Destino ainda não disponível">Venda seu carro</span>
+          <span class="header__pending" aria-label="Agendar visita, destino ainda não disponível" title="Destino ainda não disponível">Agendar visita</span>
+          <span class="header__pending" aria-label="Contato, destino ainda não disponível" title="Destino ainda não disponível">Contato</span>
+        </nav>
+        <details class="header__menu">
+          <summary aria-label="Abrir ou fechar menu">Menu <span class="header__menu-icon" aria-hidden="true"></span></summary>
+          <nav class="header__mobile-nav" aria-label="Menu móvel">
+            <a href="index.html">Início</a>
+            <a href="estoque.html">Veículos</a>
+            <a href="sobre.html" aria-current="page">Sobre a VESPER</a>
+            <span class="header__pending">Venda seu carro <small>Em breve</small></span>
+            <span class="header__pending">Agendar visita <small>Em breve</small></span>
+            <span class="header__pending">Contato <small>Em breve</small></span>
+          </nav>
+        </details>
+      </header>
+      <div class="about-hero__content">
+        <p class="eyebrow">Concessionária multimarcas</p>
+        <h1 id="about-title">Conheça a VESPER</h1>
+        <p>Um espaço para olhar cada detalhe antes de escolher seu próximo carro.</p>
+      </div>
+    </section>
+    <section class="about-vision about-section" aria-labelledby="vision-title">
+      <p class="eyebrow">01 / Nossa visão</p>
+      <div>
+        <h2 id="vision-title">Escolhas que fazem sentido para você.</h2>
+        <p>A VESPER é uma concessionária multimarcas com modelos de diferentes estilos. Fazemos uma seleção cuidadosa e damos atenção a cada detalhe da apresentação, para que você conheça as opções com clareza e escolha o carro que combina com você.</p>
+      </div>
+      <img class="about-vision__image" src="assets/experience/showroom-seda-destaque.png" alt="Sedã em destaque no showroom noturno, com outros veículos ao fundo" width="1448" height="1086" loading="lazy" decoding="async">
+    </section>
+    <section class="about-feature about-section" aria-labelledby="space-title">
+      <div class="about-feature__copy">
+        <p class="eyebrow">02 / O espaço VESPER</p>
+        <h2 id="space-title">Um lugar para olhar com calma.</h2>
+        <p>Conhecer um veículo pede tempo. No espaço VESPER, você pode observar linhas e detalhes com calma, no seu ritmo.</p>
+      </div>
+      <div class="about-feature__visual"><img src="assets/experience/showroom-interior-noturno.png" alt="Interior do showroom noturno com área de estar e veículos em exposição" width="1448" height="1086" loading="lazy" decoding="async"></div>
+    </section>
+    <section class="about-feature about-feature--reverse about-section" aria-labelledby="visit-title">
+      <div class="about-feature__copy">
+        <p class="eyebrow">03 / De perto</p>
+        <h2 id="visit-title">Da seleção à visita.</h2>
+        <ol class="experience__pillars">
+          <li><span class="experience__number">01</span><div><h3>Seleção criteriosa</h3><p>Modelos escolhidos com atenção ao estilo e à apresentação.</p></div></li>
+          <li><span class="experience__number">02</span><div><h3>Atendimento pessoal</h3><p>Uma conversa para entender o que você procura.</p></div></li>
+          <li><span class="experience__number">03</span><div><h3>Visita agendada</h3><p>Um momento dedicado a conhecer o veículo de perto.</p></div></li>
+        </ol>
+      </div>
+      <div class="about-feature__visual"><img src="assets/experience/atendimento-reflexos-ambar.png" alt="Conversa em uma área de atendimento do showroom, com veículo em primeiro plano" width="1448" height="1086" loading="lazy" decoding="async"></div>
+    </section>
+    <section class="about-invitation about-section" aria-labelledby="invitation-title">
+      <p class="eyebrow">O próximo passo</p>
+      <h2 id="invitation-title">Seu próximo capítulo começa com uma visita.</h2>
+      <div class="experience__action">
+        <button class="showcase__button" type="button" disabled title="Agendamento em preparação">Agendar visita</button>
+        <small>Agendamento em breve</small>
+      </div>
+      <a class="about-invitation__return" href="index.html">Voltar ao início</a>
+    </section>
+  </main>
+</body>
+</html>
