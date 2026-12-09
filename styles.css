@@ -119,7 +119,10 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 7px; }
 .about-invitation { min-height: 550px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; background: var(--alternate); }
 .about-invitation h2 { max-width: 900px; }
 .about-invitation .experience__action { margin-top: 38px; }
-.about-invitation .showcase__button:disabled { opacity: 1; cursor: not-allowed; }
+.about-invitation .showcase__button[aria-disabled="true"] { opacity: 1; cursor: not-allowed; }
+.about-invitation .showcase__button[aria-disabled="true"]:hover { background: transparent; color: var(--paper); }
+.about-invitation .showcase__button[aria-disabled="true"]:focus-visible { background: transparent; color: var(--paper); }
+.about-invitation .experience__action small { font-size: 13px; letter-spacing: normal; text-transform: none; }
 .about-invitation__return { margin-top: 58px; padding-bottom: 6px; border-bottom: 1px solid var(--accent); color: var(--paper); font-size: 13px; font-weight: 600; }
 .about-invitation__return:hover { color: var(--accent); }
 /* The home transition follows scroll progress; unsupported browsers keep the static layout. */
